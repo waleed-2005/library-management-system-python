@@ -1,6 +1,6 @@
 # Library Management System (Python Mini Project)
 
-A simple console-based Library Management System built as part of my AI/ML Internship — Python Foundations Lab.
+A simple console-based Library Management System built as part of my Python Programming Internship — Python Foundations Lab.
 
 ## What it does
 - Add new books to the library
